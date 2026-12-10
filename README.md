@@ -1,0 +1,2 @@
+# zverki-updater
+zverki
