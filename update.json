@@ -1,5 +1,5 @@
 {
-  "version": "2.2.1",
+  "version": "2.3.0",
   "notes": "v2.3.0 — фикс slow mode и статы зверьков, дневной автопилот, антифрод-окна, менеджер ЧС/мутов, автоперелистывание /live и полный JSON-бэкап",
   "releaseUrl": "https://disk.yandex.ru/d/ouJpOrzuOBn08Q",
   "rareKeywords": [
