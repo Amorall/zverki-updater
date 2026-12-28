@@ -1,6 +1,6 @@
 {
   "version": "2.3.0",
-  "notes": "v2.3.0 — фикс slow mode и статы зверьков, дневной автопилот, антифрод-окна, менеджер ЧС/мутов, автоперелистывание /live и полный JSON-бэкап",
+  "notes": "fix: баланс больше не залипает после перезагрузки/смены аккаунта",
   "releaseUrl": "https://disk.yandex.ru/d/ouJpOrzuOBn08Q",
   "rareKeywords": [
     "apple airpods max silver",
